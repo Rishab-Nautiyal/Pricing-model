@@ -1,0 +1,7 @@
+Processor Family,Generation,RAM (GB),SSD (GB),Price
+i5,8th,8,256,25000
+i5,10th,8,256,30000
+i7,8th,16,512,35000
+i7,10th,16,512,40000
+i3,7th,4,128,15000
+i9,11th,32,1024,80000
